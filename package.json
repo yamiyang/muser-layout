@@ -1,0 +1,23 @@
+{
+  "name": "muser-layout",
+  "version": "2.0.0-dev.0",
+  "description": "Measurement and single-line flex layout for Muser Canvas components",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "license": "ISC",
+  "author": "YAMI",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yamiyang/muser-layout.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.cjs"
+  },
+  "devDependencies": {
+    "typescript": "4.9.5"
+  }
+}
