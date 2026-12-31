@@ -1,7 +1,7 @@
 {
-  "name": "muser-layout",
+  "name": "motmot-layout",
   "version": "2.0.0-dev.0",
-  "description": "Measurement and single-line flex layout for Muser Canvas components",
+  "description": "Measurement and single-line flex layout for Motmot Canvas components",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
@@ -11,7 +11,7 @@
   "author": "YAMI",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yamiyang/muser-layout.git"
+    "url": "git+https://github.com/yamiyang/motmot-layout.git"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
