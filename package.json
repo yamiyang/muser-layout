@@ -11,7 +11,7 @@
   "author": "YAMI",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yamiyang/motmot-layout.git"
+    "url": "git+https://github.com/yamiyang/kinyo-layout.git"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
